@@ -2,6 +2,8 @@
 
 **Semantics-Guided Mixture of Experts for Multi-class Disease Classification Based on Radiology Reports**
 
+We are delighted that our paper has been accepted by IEEE Transactions on Neural Networks and Learning Systems.
+
 SGMoE specializes multiple classification experts in handling different disease types and modes, each learning class boundaries within a specific subspace of the feature distribution. Especially works on the multi-class medical reports.
 
 <img width="1493" height="621" alt="image" src="https://github.com/user-attachments/assets/d5324884-91fe-4b8f-8945-71d9703f6815" />
